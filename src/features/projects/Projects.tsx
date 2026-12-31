@@ -16,7 +16,7 @@ function Projects() {
             'A relaxing town builder.' +
             ' Created as a challenge to build something outside the typical website structure.' +
             ' Everything but the assets themselves are created from scratch including pan & scale, click & drag, animation, tile placement, and sound effects.' +
-            ' No other external libraries or Canvas elements. Built in 2023, before LLMs got good :)',
+            ' No other external libraries or Canvas elements. Built in 2023, before agentic AI got good :)',
          image: tinyTown,
          tags: ['React', 'Redux', 'TypeScript'],
          codeUrl: 'https://github.com/hobblyhoy/little-town/',
@@ -36,7 +36,7 @@ function Projects() {
          title: 'Quilti',
          description:
             'A user driven image collection site where anyone can contribute to an infinite quilt of artworks.' +
-            ' Created during a time restricted build challenge going from idea generation to hosted solution in under 40 hours.' +
+            ' Created during a time restricted build challenge going from idea generation to hosted solution in under 40 hours (Without AI!).' +
             ' This project is heavily cached at all layers and required many rounds of trade-off analysis in order for it to work well under my limited hosting resources.',
          image: quiltiImage,
          tags: ['React', 'Fabric.js', 'Canvas', '.NET'],
